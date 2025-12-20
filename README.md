@@ -195,7 +195,7 @@ Mở file `wine-quality.ipynb` và chạy lần lượt từ trên xuống.
 
 ---
 
-## Bước 8: Tái lập kết quả (Reproducibility)
+## 8. Tái lập kết quả (Reproducibility)
 Để kết quả ổn định khi chạy lại, nên cố định random_state trong:
 - Train/Test split (ví dụ: train_test_split(..., random_state=42, stratify=y))
 - SMOTETomek (nếu có tham số seed/random_state)
