@@ -148,7 +148,7 @@ Kết quả (theo báo cáo):
 Chi tiết đầy đủ về:
 - confusion matrix,
 - classification report theo từng lớp,
-- và phân tích thay đổi giữa baseline/pruning/tuning  
+- phân tích thay đổi giữa baseline/pruning/tuning  
 xem tại `wine_quality_report.pdf`.
 
 ---
@@ -169,6 +169,8 @@ Notebook có phần trích xuất `feature_importances_` và trực quan hoá b�
 - Scikit-learn
 - Imbalanced-learn (SMOTETomek)
 - (Optional) Joblib (lưu model/scaler)
+
+---
 
 ## 7) Cách chạy project (run locally)
 
@@ -191,7 +193,9 @@ jupiter notebook
 ```
 Mở file `wine-quality.ipynb` và chạy lần lượt từ trên xuống.
 
-## Bước 9: Tái lập kết quả (Reproducibility)
+---
+
+## Bước 8: Tái lập kết quả (Reproducibility)
 Để kết quả ổn định khi chạy lại, nên cố định random_state trong:
 - Train/Test split (ví dụ: train_test_split(..., random_state=42, stratify=y))
 - SMOTETomek (nếu có tham số seed/random_state)
@@ -204,7 +208,9 @@ Ngoài ra, nên ghi rõ:
 - metric dùng để tối ưu (accuracy hoặc macro-F1),
 - tập tham số (search space) và số lần thử n_iter.
 
-## 10. Hạn chế và hướng phát triển
+---
+
+## 9. Hạn chế và hướng phát triển
 ### Hạn chế
 - Decision Tree dễ overfitting, cần pruning/tuning để tổng quát tốt.
 - Dữ liệu mất cân bằng lớp (quality tập trung ở 5–6) làm mô hình dễ thiên lệch nếu chỉ tối ưu accuracy.
@@ -217,7 +223,9 @@ Ngoài ra, nên ghi rõ:
 - Thêm interpretability: permutation importance, partial dependence (nếu cần)
 - Đóng gói demo: lưu model/scaler bằng joblib; xây UI đơn giản bằng Streamlit (nhập feature → dự đoán quality)
 
-## 11) Tài liệu liên quan
+---
+
+## 10) Tài liệu liên quan
 - wine-quality.ipynb: toàn bộ code và thực nghiệm (EDA → preprocessing → modeling → evaluation)
 - wine_quality_report.pdf: báo cáo phân tích insight, kết quả đánh giá, và so sánh baseline/pruning/tuning
 - winequality-red.csv: dữ liệu đầu vào
